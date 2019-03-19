@@ -2,4 +2,4 @@
 
 ### Index
 
-[Command list for Discord bot](pinchybot-discord.md)
+[Command list for Discord bot](https://github.com/ZetaRift/pinchybot-doc/wiki/PinchyBot-Discord)
